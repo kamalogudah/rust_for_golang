@@ -1,0 +1,5 @@
+[book]
+title = "Rust for Go Developers"
+authors = ["Rust for Go Developers contributors"]
+language = "en"
+src = "src"
